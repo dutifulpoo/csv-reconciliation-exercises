@@ -1,0 +1,9 @@
+payout_id,entry_id,net_usd,entry_type
+po_101,tx_001,124.35,sale
+po_101,tx_002,-20.00,refund
+po_101,tx_003,-4.35,fee
+po_102,tx_004,50.00,sale
+po_103,tx_005,120.00,sale
+po_104,tx_006,10.00,sale
+po_105,tx_007,"$3,010.12",sale
+po_105,tx_008,($10.12),fee

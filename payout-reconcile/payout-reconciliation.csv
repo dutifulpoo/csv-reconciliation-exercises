@@ -1,0 +1,7 @@
+﻿payout_reference,status,ledger_net_usd,bank_total_usd,bank_less_ledger_usd,ledger_count,bank_count,ledger_lines,bank_lines
+po_102,Bank below ledger,50.00,49.75,-0.25,1,1,5,4
+po_103,Bank above ledger,120.00,120.40,0.40,1,1,6,5
+po_104,Missing bank movement,10.00,,,1,0,7,
+po_106,Unmatched bank movement,,8.00,,0,1,,7
+po_101,Matched,100.00,100.00,0.00,3,2,2;3;4,2;3
+po_105,Matched,3000.00,3000.00,0.00,2,1,8;9,6

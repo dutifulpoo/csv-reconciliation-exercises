@@ -1,0 +1,9 @@
+sku,status,older_unit_cost,revised_unit_cost,unit_cost_change,older_retail_price,revised_retail_price,older_margin_pct,revised_margin_pct,margin_change_pp,needs_review,review_reasons,older_line,revised_line,forecast_units,projected_cost_change
+001,Changed,12.40,14.70,2.30,20.00,20.00,38.00,26.50,-11.50,yes,Unit cost increased; Margin dropped at least 5 pp,2,2,200,460.00
+1,Unchanged,8.00,8.00,0.00,16.00,16.00,50.00,50.00,0.00,no,,3,3,,
+A-010,Changed,10.00,11.00,1.00,20.00,20.00,50.00,45.00,-5.00,yes,Unit cost increased; Margin dropped at least 5 pp,4,4,,
+BOX-A,Changed,20.00,22.00,2.00,20.00,20.00,0.00,-10.00,-10.00,yes,Unit cost increased; Revised margin below 25%; Margin dropped at least 5 pp,7,5,10,20.00
+'+VENDOR,Unchanged,15.00,15.00,0.00,20.00,20.00,25.00,25.00,0.00,no,,6,6,,
+TUNE-2,Changed,100.00,100.00,0.00,125.00,140.00,20.00,28.57,8.57,no,,8,7,,
+NEW-15,Added,,7.65,,,14.00,,45.36,,yes,SKU added,,8,40,
+D-99,Removed,8.00,,,16.00,,50.00,,,yes,SKU removed,5,,,

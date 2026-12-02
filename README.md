@@ -11,3 +11,7 @@ exports and supplier files. All examples use synthetic data.
   purchasing checklist using a free spreadsheet and two CSV exports.
 - [Keep leading zeros when you open a supplier CSV in Excel](excel-skus/)
   Download the original sample CSV and the cleaned Excel workbook.
+- [Audit a supplier price change](supplier-price-audit/) Trace a margin
+  drop and calculate the extra cost at forecast volume.
+- [Reconcile a payout](payout-reconcile/) Match ledger activity to bank
+  movements and see which differences need review.
