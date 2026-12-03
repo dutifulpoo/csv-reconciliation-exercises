@@ -13,5 +13,5 @@ exports and supplier files. All examples use synthetic data.
   Download the original sample CSV and the cleaned Excel workbook.
 - [Audit a supplier price change](supplier-price-audit/) Trace a margin
   drop and calculate the extra cost at forecast volume.
-- [Reconcile a payout](payout-reconcile/) Match ledger activity to bank
-  movements and see which differences need review.
+- [Does each payout reach the bank?](payout-reconcile/) Try a printable
+  bookkeeping exercise with split deposits, two CSVs and an answer key.
