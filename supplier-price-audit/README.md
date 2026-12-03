@@ -10,6 +10,17 @@ floor but triggers the drop rule. At 200 forecast units, the cost
 increase adds 460.00 to projected purchasing spend for this SKU.
 Across SKUs with forecasts, the net projected increase is 480.00.
 
+## When a supplier changes the case size
+
+[Download the free case-pack workbook](https://raw.githubusercontent.com/dutifulpoo/csv-reconciliation-exercises/main/supplier-price-audit/case-pack-check.xlsx).
+Open it in Excel, or open a blank Google Sheet and choose **File → Import →
+Upload**. On the **Case comparison** tab, edit columns A through G to
+compare the old and new quotes for one SKU at a time.
+
+In the bowl example, the supplier keeps the case price at $72 and packs
+10 bowls instead of 12. At a $15 shelf price, gross margin falls from
+60% to 52%. Ordering 120 bowls now costs $144 more.
+
 ## Check your next reorder
 
 Subtract the previous unit cost from the revised cost, then multiply by
