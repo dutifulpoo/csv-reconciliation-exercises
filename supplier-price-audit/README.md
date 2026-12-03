@@ -4,6 +4,11 @@ Compare the [older](older.csv) and [revised](revised.csv) supplier lists.
 The [actual audit report](supplier-price-audit.csv) uses a 25% margin
 floor and a 5-percentage-point drop threshold.
 
+[Watch the supplier audit walkthrough (18-second GIF)](supplier-audit-walkthrough.gif).
+The demo follows both lists into the offline app and shows the exported
+report. Five of eight SKUs need review. SKU `001` accounts for $460 of the
+$480 projected increase.
+
 SKU `001` costs 14.70 per unit, up from 12.40, while its retail price
 stays at 20.00. Gross margin falls from 38% to 26.5%, which passes the
 floor but triggers the drop rule. At 200 forecast units, the cost
