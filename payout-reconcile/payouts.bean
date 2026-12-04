@@ -1,0 +1,26 @@
+2026-11-30 open Assets:Processor USD
+2026-11-30 open Assets:In-Transit USD
+2026-11-30 open Assets:Checking USD
+2026-11-30 open Equity:Opening-Balances USD
+
+2026-11-30 * "Opening processor balance for this example"
+  Assets:Processor           100.00 USD
+  Equity:Opening-Balances   -100.00 USD
+
+2026-12-01 * "Processor issued payout A" ^payout-a
+  Assets:Processor           -48.60 USD
+  Assets:In-Transit           48.60 USD
+
+2026-12-01 * "Processor issued payout B" ^payout-b
+  Assets:Processor           -51.40 USD
+  Assets:In-Transit           51.40 USD
+
+2026-12-02 * "Bank deposit with reference A" ^payout-a
+  Assets:Checking             49.00 USD
+  Assets:In-Transit          -49.00 USD
+
+2026-12-02 * "Bank deposit with reference B" ^payout-b
+  Assets:Checking             51.00 USD
+  Assets:In-Transit          -51.00 USD
+
+2026-12-03 balance Assets:In-Transit 0.00 USD

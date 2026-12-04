@@ -21,6 +21,26 @@ differences and the entries to look at next.
    one is $0.40 over, and two appear in only one file. The line numbers
    show where to start investigating each difference.
 
+## Find two differences that cancel in Fava
+
+Open the [two-payout Beancount ledger](payouts.bean) in Fava. The
+processor issued $100 across two payouts. The bank received $100, and
+the balance assertion on `Assets:In-Transit` passes. To find out whether
+each payout arrived in full, run this in Fava's **Query** report.
+
+```sql
+SELECT joinstr(links) AS payout, sum(position) AS remaining
+WHERE account = 'Assets:In-Transit'
+GROUP BY payout
+ORDER BY payout
+```
+
+Payout A shows `-0.40 USD` because the bank received $49.00 against a
+$48.60 payout. Payout B shows `0.40 USD` because the bank received
+$51.00 against a $51.40 payout. In this ledger, a positive balance is
+money still expected. The query relies on each transfer and deposit
+having exactly one link identifying its payout.
+
 ## Run the check at month-end
 
 If your exports share a payout reference, the

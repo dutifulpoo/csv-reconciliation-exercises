@@ -31,6 +31,18 @@ for $144. To try your own quantities, open
 [Business tools](https://brayster302.gumroad.com/business-tools) and choose
 **Compare whole-case orders**.
 
+You can use the same calculator to compare two suppliers. Enter $60 for
+a case of 12 from supplier A and $44 for a case of 8 from supplier B.
+Assume each supplier requires full cases and charges no freight.
+
+- For 14 items, A ships 24 for $120. B ships 16 for $88. Buying from B
+  takes $32 less cash, even though its unit price is $5.50 to A's $5.
+- For 17 items, both ship 24. A still charges $120, while B now needs
+  three cases at $132. Buying from A takes $12 less cash.
+
+In Excel or Sheets, enter units needed in A2, units per case in B2 and
+case price in C2. Use `=ROUNDUP(A2/B2,0)*C2` for the order cost.
+
 ## Check your next reorder
 
 Subtract the previous unit cost from the revised cost, then multiply by
