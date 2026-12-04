@@ -26,6 +26,11 @@ In the bowl example, the supplier keeps the case price at $72 and packs
 10 bowls instead of 12. At a $15 shelf price, gross margin falls from
 60% to 52%. Ordering 120 bowls now costs $144 more.
 
+For 11 bowls, you used to buy one case for $72 and now need two cases
+for $144. To try your own quantities, open
+[Business tools](https://brayster302.gumroad.com/business-tools) and choose
+**Compare whole-case orders**.
+
 ## Check your next reorder
 
 Subtract the previous unit cost from the revised cost, then multiply by
@@ -33,9 +38,6 @@ the units you expect to buy. In a spreadsheet, with the previous cost
 in A2, revised cost in B2 and quantity in C2, enter `=(B2-A2)*C2`.
 The sample gives `(14.70-12.40)*200 = 460.00`. A negative result means
 that the reorder costs less.
-
-[Try the free reorder calculator](https://brayster302.gumroad.com/business-tools?utm_source=supplier_sample&utm_medium=worked_example&utm_campaign=reorder_calculator)
-with your own two prices and quantity. The calculation runs in the browser.
 
 In your files, use the same currency and unit of measure. Import the
 SKU column as text in Excel to retain leading zeros.
