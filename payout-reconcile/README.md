@@ -3,6 +3,11 @@
 A processor reports a $100 payout. The bank shows deposits of $60.50 and
 $39.50. The amounts add up, but do both deposits belong to that payout?
 
+[Try one payout in your browser](https://brayster302.gumroad.com/payout-check).
+The example starts with the second deposit 25 cents short. Change it to
+$39.50 and run the check again, or use amounts from a payout you know.
+You can try up to five entries per side without sharing any files.
+
 [Download the free two-page exercise and answer key (PDF)](https://raw.githubusercontent.com/dutifulpoo/csv-reconciliation-exercises/main/payout-reconcile/payout-reconciliation-exercise.pdf)
 
 You can print the first page for a bookkeeping lesson. It contains both
