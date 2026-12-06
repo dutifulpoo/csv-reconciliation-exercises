@@ -38,6 +38,16 @@ An omitted SKU tells you only what appeared in this export. Check with the
 supplier before changing availability. In an incremental feed, a supplier
 can omit every unchanged item.
 
-For a point-and-click report, the studio sells an optional
-[$7 Compare CSV Exports app](https://brayster302.gumroad.com/l/csv-compare?utm_source=duckdb_show_and_tell&utm_medium=community_tutorial&utm_campaign=csv_reconciliation).
-It lists added and removed IDs and shows which fields changed.
+## Compare two inventory backups
+
+Choose an ID that stays the same across both backups and is unique in
+each. If you stock the same product in multiple sizes or conditions,
+use a variant or lot ID so those lines stay separate. Keep the IDs as
+text when exporting through a spreadsheet.
+
+The studio’s optional
+[$7 Compare CSV Exports app](https://brayster302.gumroad.com/l/csv-compare?utm_source=duckdb_show_and_tell&utm_medium=community_tutorial&utm_campaign=csv_reconciliation)
+runs offline. Open `Open.html` in desktop Chrome or Edge, choose the
+older and revised files above, and select `sku`. **Compare CSVs** shows
+`003` added, `002` removed from the file, and `001` still present with
+its quantity changed from four to zero. The app can save a JSON report.
