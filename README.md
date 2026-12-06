@@ -3,6 +3,8 @@
 Free exercises from CTP Studios Scripts for people working with order
 exports and supplier files. All examples use synthetic data.
 
+- [Why does a 14-unit stock count show 17?](stock-by-location/) Check a
+  three-row inventory export for an accidental repeat across two locations.
 - [Why did the order total rise after a join?](order-totals/) Run a small
   query in a browser and find the customer record that doubled a sale.
 - [Zero stock or missing SKU?](stock-status/) Compare two inventory files
