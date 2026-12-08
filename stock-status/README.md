@@ -40,14 +40,21 @@ can omit every unchanged item.
 
 ## Compare two inventory backups
 
+[Download the worked Excel report](stock-change-report.xlsx) and open
+the **Changes** sheet. It shows `001` changing from four units to zero,
+with row 2 in the older export and row 3 in the revised export. The
+removed SKU `002` has an older row and a blank newer row.
+
 Choose an ID that stays the same across both backups and is unique in
 each. If you stock the same product in multiple sizes or conditions,
 use a variant or lot ID so those lines stay separate. Keep the IDs as
 text when exporting through a spreadsheet.
 
+Open the [free browser trial](https://brayster302.gumroad.com/csv-compare-trial),
+choose the two sample files above, and select `sku`. **Compare exports**
+shows one added SKU, one removed SKU, and one quantity change.
+
 The studio’s optional
-[$7 Compare CSV Exports app](https://brayster302.gumroad.com/l/csv-compare?utm_source=duckdb_show_and_tell&utm_medium=community_tutorial&utm_campaign=csv_reconciliation)
-runs offline. Open `Open.html` in desktop Chrome or Edge, choose the
-older and revised files above, and select `sku`. **Compare CSVs** shows
-`003` added, `002` removed from the file, and `001` still present with
-its quantity changed from four to zero. The app can save a JSON report.
+[$7 Compare CSV Exports app](https://brayster302.gumroad.com/l/csv-compare?utm_source=github&utm_medium=worked_example&utm_campaign=inventory_backup_check)
+runs offline and saves the full report in Excel or JSON. Open `Open.html`
+in desktop Chrome or Edge to get started.
